@@ -4,14 +4,304 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#101a2b" />
-    <meta name="description" content="ValeDev: desarrollo de páginas web profesionales para empresas, negocios y emprendedores." />
-    <title>ValeDev | Desarrollo web profesional</title>
+    <title>ValeDev | Páginas web y Google Maps para negocios en Lima</title>
+    <meta name="description" content="ValeDev crea páginas web profesionales y pone tu negocio en Google Maps para que más clientes te encuentren y te escriban por WhatsApp. Lima, Perú." />
+    <link rel="canonical" href="https://valedev-portafolio.vercel.app/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!-- Vista previa al compartir el enlace (WhatsApp, Facebook, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:site_name" content="ValeDev" />
+    <meta property="og:title" content="ValeDev | Tu negocio merece una gran presencia digital" />
+    <meta property="og:description" content="Páginas web profesionales y perfiles de Google Maps para negocios y empresas. Lima, Perú." />
+    <meta property="og:url" content="https://valedev-portafolio.vercel.app/" />
+    <meta property="og:image" content="https://valedev-portafolio.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "ValeDev",
+      "description": "Desarrollo de páginas web y gestión de perfiles de Google Maps para negocios y empresas.",
+      "url": "https://valedev-portafolio.vercel.app/",
+      "image": "https://valedev-portafolio.vercel.app/og-image.png",
+      "telephone": "+51990073634",
+      "areaServed": "Lima, Perú",
+      "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
+      "priceRange": "S/ 200 - S/ 1,200"
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="app"></div>
+    <!--
+      Todo el contenido está aquí en HTML para que Google lo lea bien.
+      Para cambiar el mensaje de WhatsApp de un botón, edita su atributo data-wa.
+      El número se cambia en src/main.ts (constante phone).
+    -->
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="ValeDev, inicio">VALE<span>DEV</span><i>.</i></a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a>
+      </nav>
+      <a class="header-cta" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Quisiera información sobre una página web para mi negocio." target="_blank" rel="noreferrer">Hablemos <span>↗</span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> ESTUDIO DE DESARROLLO WEB</p>
+          <h1>Tu negocio merece<br>una <em>gran presencia</em><br>digital.</h1>
+          <p class="hero-copy">Diseñamos páginas web elegantes y adaptadas a celulares, y ponemos tu negocio en Google Maps para que más clientes te encuentren, te escriban y te recomienden.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#planes">Ver planes y precios <span>↘</span></a>
+            <a class="button button-ghost" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Quisiera información sobre una página web para mi negocio." target="_blank" rel="noreferrer">Solicitar información</a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span><span>DISEÑO · DESARROLLO · GOOGLE MAPS</span></div>
+        </div>
+        <div class="hero-side">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-monogram">V<span>.</span></div>
+          <div class="hero-side-label">IDEAS QUE<br>SE CONVIERTEN<br>EN EXPERIENCIAS.</div>
+          <div class="hero-index">01 — 05</div>
+        </div>
+        <div class="hero-bottom"><span>LIMA · PERÚ</span><span>CREAMOS PARA IMPULSAR TU MARCA</span><span>SCROLL ↓</span></div>
+      </section>
+
+      <section class="intro section" id="nosotros">
+        <div class="section-label">01 / QUIÉNES SOMOS</div>
+        <div class="intro-main">
+          <p class="eyebrow dark">DISEÑO CON PROPÓSITO</p>
+          <h2>Una web bien hecha<br>abre <em>nuevas puertas.</em></h2>
+          <p class="intro-copy">En ValeDev ayudamos a negocios y empresas a mostrar lo mejor de sus servicios en Internet. Combinamos diseño visual, contenido claro y herramientas de contacto para que tus clientes te encuentren en Google y te escriban directo por WhatsApp.</p>
+        </div>
+        <div class="intro-stats">
+          <div><strong>05</strong><span>NEGOCIOS YA CONFÍAN EN NOSOTROS</span></div>
+          <div><strong>3–7</strong><span>DÍAS PARA TENER TU WEB LISTA</span></div>
+        </div>
+      </section>
+
+      <section class="projects section" id="proyectos">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">TRABAJO SELECCIONADO</p><h2>Proyectos que<br><em>hablan por sí solos.</em></h2></div>
+          <p class="heading-note">Una selección de páginas desarrolladas para distintos rubros y necesidades de negocio.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <a class="project-visual maison" href="https://maisoninti.com.pe/" target="_blank" rel="noreferrer" aria-label="Visitar Maison Inti">
+              <span class="visual-kicker">PROYECTO RECIENTE</span>
+              <span class="visual-wordmark">Maison Inti</span>
+              <span class="visual-open">↗</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>01 / 05</span><span>Web de marca</span></div>
+              <h3>Maison Inti</h3>
+              <p>Sitio web de marca con dominio propio .com.pe, diseñado para presentar el negocio y facilitar el contacto con sus clientes.</p>
+              <a class="text-link" href="https://maisoninti.com.pe/" target="_blank" rel="noreferrer">Ver proyecto <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-visual air" href="https://airconsolutionsac.com/" target="_blank" rel="noreferrer" aria-label="Visitar AirconSolution Services SAC">
+              <span class="visual-kicker">SERVICIOS EMPRESARIALES</span>
+              <span class="visual-wordmark">AirconSolution Services SAC</span>
+              <span class="visual-open">↗</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>02 / 05</span><span>Web empresarial</span></div>
+              <h3>AirconSolution Services SAC</h3>
+              <p>Presencia digital para una empresa de climatización, instalaciones y servicios generales.</p>
+              <a class="text-link" href="https://airconsolutionsac.com/" target="_blank" rel="noreferrer">Ver proyecto <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-visual intuya" href="https://intuyaperu.com/" target="_blank" rel="noreferrer" aria-label="Visitar Intuya Perú">
+              <span class="visual-kicker">MARCA &amp; PRODUCTO</span>
+              <span class="visual-wordmark">Intuya Perú</span>
+              <span class="visual-open">↗</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>03 / 05</span><span>Web comercial</span></div>
+              <h3>Intuya Perú</h3>
+              <p>Una presentación digital para una marca de jabones artesanales y productos de cuidado personal.</p>
+              <a class="text-link" href="https://intuyaperu.com/" target="_blank" rel="noreferrer">Ver proyecto <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-visual cooling" href="https://cooling-solution-sac.vercel.app/" target="_blank" rel="noreferrer" aria-label="Visitar Cooling Solution SAC">
+              <span class="visual-kicker">SOLUCIONES INTEGRALES</span>
+              <span class="visual-wordmark">Cooling Solution SAC</span>
+              <span class="visual-open">↗</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>04 / 05</span><span>Web corporativa</span></div>
+              <h3>Cooling Solution SAC</h3>
+              <p>Sitio de servicios con categorías, galería de proyectos, preguntas frecuentes y contacto.</p>
+              <a class="text-link" href="https://cooling-solution-sac.vercel.app/" target="_blank" rel="noreferrer">Ver proyecto <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-visual beauty" href="https://bellisimasalonyspa.vercel.app/" target="_blank" rel="noreferrer" aria-label="Visitar Bellísima Salón &amp; Spa">
+              <span class="visual-kicker">BELLEZA &amp; BIENESTAR</span>
+              <span class="visual-wordmark">Bellísima Salón &amp; Spa</span>
+              <span class="visual-open">↗</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>05 / 05</span><span>Web para belleza</span></div>
+              <h3>Bellísima Salón &amp; Spa</h3>
+              <p>Experiencia digital para un salón de belleza, con presentación de servicios y canales de reserva.</p>
+              <a class="text-link" href="https://bellisimasalonyspa.vercel.app/" target="_blank" rel="noreferrer">Ver proyecto <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="services section" id="servicios">
+        <div class="section-label light-label">02 / QUÉ HACEMOS</div>
+        <div class="services-heading"><p class="eyebrow">SOLUCIONES DIGITALES</p><h2>Todo lo que tu negocio<br>necesita para <em>destacar.</em></h2></div>
+        <div class="service-list">
+          <div class="service-item"><span>01</span><h3>Aparece en Google Maps <small>NUEVO</small></h3><p>Creamos o reclamamos el perfil de tu negocio en Google con fotos, horarios, ubicación y WhatsApp, para que te encuentren, te llamen y te recomienden.</p><b>↗</b></div>
+          <div class="service-item"><span>02</span><h3>Webs corporativas</h3><p>Una presentación profesional para empresas de servicios, construcción, mantenimiento e instalaciones.</p><b>↗</b></div>
+          <div class="service-item"><span>03</span><h3>Webs para negocios</h3><p>Páginas para salones, spa, comercios y emprendimientos que quieren llegar a más clientes.</p><b>↗</b></div>
+          <div class="service-item"><span>04</span><h3>Carta digital con QR</h3><p>Para restaurantes, pollerías y cafeterías: tu carta en el celular del cliente, con pedidos directos por WhatsApp.</p><b>↗</b></div>
+          <div class="service-item"><span>05</span><h3>Catálogos digitales</h3><p>Presenta productos y servicios con fotografías, información clara y accesos de contacto.</p><b>↗</b></div>
+          <div class="service-item"><span>06</span><h3>Integración de contacto</h3><p>Botones de WhatsApp y formularios para facilitar las consultas de tus futuros clientes.</p><b>↗</b></div>
+        </div>
+      </section>
+
+      <section class="plans section" id="planes">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">PLANES Y PRECIOS</p><h2>Elige el plan<br><em>ideal para ti.</em></h2></div>
+          <p class="heading-note">Precios claros, sin sorpresas. Pagas el 50% al iniciar y el 50% al recibir tu proyecto, por Yape, Plin o transferencia.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card">
+            <p class="plan-name">Google Maps</p>
+            <p class="plan-price"><small>Desde</small> S/ 200</p>
+            <p class="plan-copy">Para que tu negocio aparezca en Google y te encuentren.</p>
+            <ul>
+              <li>Creación o reclamo del perfil</li>
+              <li>Fotos, horarios y ubicación</li>
+              <li>Botón de WhatsApp y llamada</li>
+              <li>Código QR para pedir reseñas</li>
+            </ul>
+            <a class="button button-outline" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Me interesa el plan Google Maps para mi negocio." target="_blank" rel="noreferrer">Lo quiero <span>↗</span></a>
+          </article>
+          <article class="plan-card">
+            <p class="plan-name">Web Emprendedor</p>
+            <p class="plan-price"><small>Desde</small> S/ 500</p>
+            <p class="plan-copy">Una página sencilla y elegante para empezar a vender.</p>
+            <ul>
+              <li>Página de una sección</li>
+              <li>Adaptada a celulares</li>
+              <li>Botón de WhatsApp y mapa</li>
+              <li>Lista en 3 a 5 días</li>
+            </ul>
+            <a class="button button-outline" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Me interesa el plan Web Emprendedor." target="_blank" rel="noreferrer">Lo quiero <span>↗</span></a>
+          </article>
+          <article class="plan-card plan-featured">
+            <p class="plan-badge">MÁS COMPLETO</p>
+            <p class="plan-name">Web Empresa</p>
+            <p class="plan-price"><small>Desde</small> S/ 1,200</p>
+            <p class="plan-copy">La presencia completa para empresas que quieren destacar.</p>
+            <ul>
+              <li>Varias secciones y galería</li>
+              <li>Preguntas frecuentes y formulario</li>
+              <li>Perfil de Google Maps incluido</li>
+              <li>Optimizada para buscadores</li>
+            </ul>
+            <a class="button button-gold" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Me interesa el plan Web Empresa." target="_blank" rel="noreferrer">Lo quiero <span>↗</span></a>
+          </article>
+          <article class="plan-card">
+            <p class="plan-name">Mantenimiento</p>
+            <p class="plan-price">S/ 100 <small>/ mes</small></p>
+            <p class="plan-copy">Nos encargamos de que tu web y tu perfil estén siempre al día.</p>
+            <ul>
+              <li>Cambios de textos y fotos</li>
+              <li>Publicación de ofertas</li>
+              <li>Respuesta a reseñas de Google</li>
+              <li>Soporte por WhatsApp</li>
+            </ul>
+            <a class="button button-outline" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Me interesa el plan de Mantenimiento mensual." target="_blank" rel="noreferrer">Lo quiero <span>↗</span></a>
+          </article>
+        </div>
+        <p class="plans-note">El dominio propio (por ejemplo, tunegocio.com o tunegocio.pe) se cotiza aparte y queda siempre a nombre de tu negocio.</p>
+      </section>
+
+      <section class="process section">
+        <div class="section-label">03 / CÓMO TRABAJAMOS</div>
+        <div class="process-content"><p class="eyebrow dark">SENCILLO Y TRANSPARENTE</p><h2>De la idea a tu<br><em>nueva página web.</em></h2></div>
+        <div class="steps">
+          <div><span>01</span><h3>Nos cuentas</h3><p>Conocemos tu negocio, tus objetivos y lo que necesitas comunicar.</p></div>
+          <div><span>02</span><h3>Diseñamos</h3><p>Definimos la estructura y la apariencia de tu página.</p></div>
+          <div><span>03</span><h3>Desarrollamos</h3><p>Construimos y revisamos la web en computadora y celular.</p></div>
+          <div><span>04</span><h3>Publicamos</h3><p>Publicamos tu web y tu perfil de Google para que empieces a recibir clientes.</p></div>
+        </div>
+      </section>
+
+      <!-- Esta sección aparece sola cuando agregas testimonios reales en src/main.ts -->
+      <section class="testimonials section" id="testimonios" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow dark">LO QUE DICEN NUESTROS CLIENTES</p><h2>Negocios que<br><em>ya confían en nosotros.</em></h2></div>
+        </div>
+        <div class="testimonial-grid"></div>
+      </section>
+
+      <section class="faq section" id="preguntas">
+        <div class="section-label">04 / PREGUNTAS FRECUENTES</div>
+        <div class="faq-main">
+          <p class="eyebrow dark">RESOLVEMOS TUS DUDAS</p>
+          <h2>Preguntas<br><em>frecuentes.</em></h2>
+          <div class="faq-list">
+            <details>
+              <summary>¿Cuánto demora tener mi página web?</summary>
+              <p>Una página sencilla está lista entre 3 y 5 días. Una web empresarial con varias secciones toma alrededor de una semana, según lo rápido que nos envíes tus fotos y textos.</p>
+            </details>
+            <details>
+              <summary>¿Cómo es el pago?</summary>
+              <p>Pagas el 50% al iniciar y el 50% restante cuando revisas y apruebas tu proyecto. Aceptamos Yape, Plin y transferencia bancaria.</p>
+            </details>
+            <details>
+              <summary>¿El dominio está incluido?</summary>
+              <p>El dominio propio (tunegocio.com o tunegocio.pe) se cotiza aparte, cuesta entre S/ 40 y S/ 120 al año y siempre queda registrado a nombre de tu negocio.</p>
+            </details>
+            <details>
+              <summary>¿Mi negocio va a salir primero en Google?</summary>
+              <p>Nadie puede garantizar el primer lugar en Google. Lo que sí hacemos es dejar tu perfil y tu web completos, profesionales y bien configurados, para que tengas muchas más posibilidades de que te encuentren.</p>
+            </details>
+            <details>
+              <summary>¿Puedo hacer cambios después?</summary>
+              <p>Sí. Puedes pedir cambios puntuales cuando los necesites o tomar el plan de mantenimiento mensual para que nos encarguemos de todo.</p>
+            </details>
+            <details>
+              <summary>¿Necesito tener fotos y textos?</summary>
+              <p>Si los tienes, mejor. Si no, te ayudamos a redactar los textos y a elegir imágenes adecuadas para tu negocio.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contacto">
+        <div class="contact-orb"></div>
+        <p class="eyebrow">¿EMPEZAMOS?</p>
+        <h2>Tu próximo proyecto<br>puede <em>comenzar aquí.</em></h2>
+        <p class="contact-copy">Cuéntanos qué necesita tu negocio. Conversemos sobre una página web y un perfil de Google que representen el valor de tu marca.</p>
+        <a class="button button-gold" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Quisiera información sobre una página web para mi negocio." target="_blank" rel="noreferrer">Conversemos por WhatsApp <span>↗</span></a>
+        <div class="contact-details"><span>LIMA, PERÚ</span><a href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Quisiera información sobre una página web para mi negocio." target="_blank" rel="noreferrer">+51 990 073 634</a></div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="brand" href="#inicio">VALE<span>DEV</span><i>.</i></a><span>© <span class="year">2026</span> ValeDev. Todos los derechos reservados.</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+    <a class="whatsapp-float" href="https://wa.me/51990073634" data-wa="Hola, ValeDev. Quisiera información sobre una página web para mi negocio." target="_blank" rel="noreferrer" aria-label="Contactar a ValeDev por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.54 1.75 6.52L3 29l6.65-1.74A13 13 0 0 0 16.04 29C23.2 29 29 23.17 29 16S23.2 3 16.04 3Zm0 23.8c-1.98 0-3.92-.53-5.61-1.54l-.4-.24-3.95 1.03 1.05-3.84-.26-.4A10.77 10.77 0 0 1 5.2 16c0-5.96 4.86-10.8 10.84-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.97-4.84 10.8-10.8 10.8Zm5.93-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.51-2.63-1.62-.97-.87-1.63-1.94-1.82-2.27-.19-.33-.02-.5.14-.67.15-.15.33-.38.5-.57.16-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.14-.3-.22-.63-.38Z"/></svg></a>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

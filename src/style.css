@@ -9,3 +9,45 @@
 .footer{background:#0b1422;color:#8c98a8;padding:25px 7.2%;display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:.1em}.footer .brand{font-size:18px}.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);transition:transform .2s ease,background .2s ease;animation:wa-pulse 2.4s infinite}.whatsapp-float:hover{background:#1ebe5b;transform:scale(1.08)}.whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:3px}.whatsapp-float svg{width:32px;height:32px;fill:currentColor}@keyframes wa-pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 24px rgba(37,211,102,.45)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 8px 24px rgba(37,211,102,.45)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 8px 24px rgba(37,211,102,.45)}}@media(prefers-reduced-motion:reduce){.whatsapp-float{animation:none;transition:none}}
 @media(max-width:800px){.site-header{height:70px;padding:0 6%}.desktop-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#101a2b;padding:22px 6%;flex-direction:column;gap:20px}.desktop-nav.nav-open{display:flex}.header-cta{margin-left:auto;margin-right:18px}.menu-toggle{display:block}.hero{padding:80px 7% 75px;grid-template-columns:1fr;min-height:780px}.hero h1{font-size:52px}.hero-side{height:230px;margin-top:20px}.orbit-one{width:210px;height:210px}.orbit-two{width:280px;height:150px}.hero-monogram{font-size:130px}.hero-side-label{right:5%;bottom:0}.hero-index{left:5%;bottom:0}.hero-bottom{left:7%;right:7%;font-size:7px}.hero-bottom span:nth-child(2){display:none}.section{padding:78px 7%}.intro{grid-template-columns:1fr;gap:15px}.intro-stats{display:flex;gap:35px;margin-top:10px;border-left:0;padding-left:0}.intro-stats div{margin:0}.section-heading{display:block}.heading-note{margin-top:0}.project-grid{grid-template-columns:1fr;gap:22px}.project-visual{height:220px}.services{grid-template-columns:1fr;gap:15px}.service-list{grid-column:1}.service-item{grid-template-columns:28px 1fr 18px}.service-item p{grid-column:2;grid-row:2}.service-item b{grid-column:3;grid-row:1}.process{grid-template-columns:1fr}.process-content,.steps{grid-column:1}.steps{grid-template-columns:1fr 1fr}.contact-details{margin-top:60px}.footer{gap:18px;flex-wrap:wrap}.footer>span{order:3;width:100%}}
 @media(max-width:420px){.hero h1{font-size:43px}.hero-actions{gap:9px}.button{padding:14px 15px}.project-visual{height:190px}.steps{gap:18px}.whatsapp-float{right:14px;bottom:14px;width:54px;height:54px}.whatsapp-float svg{width:28px;height:28px}.footer{padding:22px 6%}}
+
+/* Nuevo: proyecto Maison Inti, planes, testimonios y preguntas frecuentes */
+.project-visual.maison{background:linear-gradient(135deg,#3b2f26,#a98552)}
+.project-card:last-child:nth-child(odd){grid-column:1/-1}
+.service-item h3 small{display:inline-block;margin-left:8px;padding:3px 7px;font:700 8px 'DM Sans',sans-serif;letter-spacing:.14em;color:#172235;background:#d3b783;vertical-align:middle}
+.button-outline{border:1px solid #c4aa7c;color:#172235}
+.button-outline:hover{background:#172235;color:#fff;border-color:#172235}
+.plans{background:#f6f5f1}
+.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.plan-card{background:#fff;border:1px solid #e4dfd4;padding:30px 24px;display:flex;flex-direction:column;position:relative}
+.plan-featured{background:#101a2b;color:#fff;border-color:#c9aa72}
+.plan-badge{position:absolute;top:-11px;left:24px;margin:0;background:#d3b783;color:#172235;font-size:9px;font-weight:700;letter-spacing:.16em;padding:5px 9px}
+.plan-name{font:600 17px Manrope,sans-serif;margin:0 0 14px}
+.plan-price{font:600 34px Manrope,sans-serif;letter-spacing:-.03em;margin:0;color:#a78b5c}
+.plan-featured .plan-price{color:#d6bd91}
+.plan-price small{font:500 11px 'DM Sans',sans-serif;letter-spacing:0;color:#858b91}
+.plan-featured .plan-price small,.plan-featured .plan-copy,.plan-featured li{color:#b9c2ce}
+.plan-copy{font-size:12px;line-height:1.7;color:#777f88;margin:12px 0 18px}
+.plan-card ul{list-style:none;padding:0;margin:0 0 26px;flex:1}
+.plan-card li{font-size:12px;line-height:1.6;color:#5f6770;padding:8px 0 8px 20px;border-top:1px solid #eeebe4;position:relative}
+.plan-featured li{border-top-color:#2a3850}
+.plan-card li:before{content:"✓";position:absolute;left:0;color:#b09260;font-weight:700}
+.plan-card .button{justify-content:space-between}
+.plans-note{margin:28px 0 0;font-size:12px;color:#858b91}
+.testimonials{background:#eeede8}
+.testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.testimonial-card{margin:0;background:#fff;padding:28px}
+.testimonial-card blockquote{margin:0 0 20px;font:400 17px/1.6 Georgia,serif;color:#172235}
+.testimonial-card figcaption strong{display:block;font-size:13px}
+.testimonial-card figcaption span{font-size:11px;color:#a08b68;letter-spacing:.06em}
+.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:25px;background:#fff}
+.faq-main{grid-column:2}
+.faq-list details{border-top:1px solid #e4dfd4;padding:20px 0}
+.faq-list details:last-child{border-bottom:1px solid #e4dfd4}
+.faq-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:600 16px Manrope,sans-serif;color:#172235}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";color:#a78b5c;font-size:22px;line-height:1}
+.faq-list details[open] summary:after{content:"–"}
+.faq-list details p{margin:12px 0 0;font-size:13px;line-height:1.8;color:#737b84;max-width:640px}
+@media(max-width:1000px){.plan-grid{grid-template-columns:1fr 1fr;row-gap:30px}}
+@media(max-width:800px){.faq{grid-template-columns:1fr}.faq-main{grid-column:1}.project-card:last-child:nth-child(odd){grid-column:auto}}
+@media(max-width:560px){.plan-grid{grid-template-columns:1fr}}
